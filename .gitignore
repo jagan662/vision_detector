@@ -1,0 +1,6 @@
+# Virtual Environment
+venv/
+__pycache__/
+
+# Large Weights File (YOLO automatically downloads this when run)
+yolov8n.pt
